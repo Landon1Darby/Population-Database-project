@@ -1,0 +1,14 @@
+D:\cs 162\chapter 13\population data base\population data base\obj\Debug\population data base.csproj.AssemblyReference.cache
+D:\cs 162\chapter 13\population data base\population data base\obj\Debug\population_data_base.Form1.resources
+D:\cs 162\chapter 13\population data base\population data base\obj\Debug\population_data_base.Properties.Resources.resources
+D:\cs 162\chapter 13\population data base\population data base\obj\Debug\population data base.csproj.GenerateResource.cache
+D:\cs 162\chapter 13\population data base\population data base\obj\Debug\population data base.csproj.CoreCompileInputs.cache
+D:\cs 162\chapter 13\population data base\population data base\bin\Debug\Database1.mdf
+D:\cs 162\chapter 13\population data base\population data base\bin\Debug\Database1_log.ldf
+D:\cs 162\chapter 13\population data base\population data base\bin\Debug\PopulationDB.mdf
+D:\cs 162\chapter 13\population data base\population data base\bin\Debug\PopulationDB_log.ldf
+D:\cs 162\chapter 13\population data base\population data base\bin\Debug\population data base.exe.config
+D:\cs 162\chapter 13\population data base\population data base\bin\Debug\population data base.exe
+D:\cs 162\chapter 13\population data base\population data base\bin\Debug\population data base.pdb
+D:\cs 162\chapter 13\population data base\population data base\obj\Debug\population data base.exe
+D:\cs 162\chapter 13\population data base\population data base\obj\Debug\population data base.pdb
