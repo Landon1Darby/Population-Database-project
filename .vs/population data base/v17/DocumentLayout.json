@@ -7,7 +7,7 @@
       "RelativeMoniker": "D:0:0:{E5155A68-9C7D-4789-B976-BF7FC62E363C}|population data base\\population data base.csproj|solutionrelative:population data base\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E5155A68-9C7D-4789-B976-BF7FC62E363C}|population data base\\population data base.csproj|d:\\cs 162\\chapter 13\\population data base\\population data base\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{E5155A68-9C7D-4789-B976-BF7FC62E363C}|population data base\\population data base.csproj|D:\\cs 162\\chapter 13\\population data base\\population data base\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{E5155A68-9C7D-4789-B976-BF7FC62E363C}|population data base\\population data base.csproj|solutionrelative:population data base\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -28,7 +28,7 @@
               "RelativeDocumentMoniker": "population data base\\Form1.cs",
               "ToolTip": "D:\\cs 162\\chapter 13\\population data base\\population data base\\Form1.cs",
               "RelativeToolTip": "population data base\\Form1.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAEwC4AAABNAAAAAAAAAA==",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAwwF4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-29T18:50:04.105Z",
               "EditorCaption": ""
@@ -42,8 +42,7 @@
               "ToolTip": "D:\\cs 162\\chapter 13\\population data base\\population data base\\Form1.cs [Design]",
               "RelativeToolTip": "population data base\\Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-29T18:43:14.574Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-05-29T18:43:14.574Z"
             }
           ]
         }
